@@ -144,4 +144,6 @@ MIT
 Built by [Rene Turcios](https://github.com/CloudCorpRecords) — vibe coder / agent-native dev building in public in SF. [Follow @CloudCorpRecords](https://github.com/CloudCorpRecords) for the next tool.
 The family: [greenlight](https://github.com/CloudCorpRecords/greenlight) · [injectcheck](https://github.com/CloudCorpRecords/injectcheck) · [actionpin](https://github.com/CloudCorpRecords/actionpin) · [shipcheck](https://github.com/CloudCorpRecords/shipcheck) — all on npm under `@reneturcios/` and in the official MCP Registry.
 
+
+Built alongside [Xod](https://github.com/CloudCorpRecords/xod), the auto approver for AI agents.
 If hookcheck saved you time, star this repo: it helps other developers find it.
